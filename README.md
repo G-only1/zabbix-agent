@@ -24,7 +24,7 @@ Current installing the latest 8.0 version.
 ## One-liner
 
 ```sh
-curl --no-alpn -sL "https://raw.githubusercontent.com/ping-localhost/zabbix-agent/refs/heads/master/install.sh" | sh
+sudo curl --no-alpn -sL "https://raw.githubusercontent.com/G-only1/zabbix-agent/refs/heads/master/install.sh" | sudo sh
 ```
 
 ## Post-installation
