@@ -92,7 +92,7 @@ main() {
     esac
 
     # Configure Zabbix agent
-    CONF_URL="https://raw.githubusercontent.com/ping-localhost/zabbix-agent/master/zabbix_agent2.conf"
+    CONF_URL="https://raw.githubusercontent.com/G-only1/zabbix-agent/refs/heads/master/zabbix_agent2.conf"
     CONF_TMP="$WORK_DIR/zabbix_agent2.conf"
     CONF_DEST="/etc/zabbix/zabbix_agent2.conf"
 
